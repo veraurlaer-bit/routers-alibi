@@ -1,0 +1,20 @@
+任务：为 make.fun 免费一行段子赛 The Router's Alibi 完成阶段一构建（只构建，不打包、不提交；提交由 02:45 的配套任务接力）。本场仓库必须在 2026-12-04 02:00 北京时间之后创建，你的会话正好在窗口内，放心做。
+
+比赛：The Router's Alibi
+- slug：u-adzinsyariif-the-router-s-alibi-28df300e
+- 免费，$2.20 赢家通吃，截止 2026-12-05 21:00 北京时间；第一轮截止 12 月 4 日 16:20
+- 内容：写一行 ≤140 字符的笑话——以 WiFi 路由器的口吻解释它为什么偏偏在最糟糕的时刻掉线，评委模型两两比
+
+步骤：
+1. kit 已下好并解压在 ~/workspace/jokes/new3/u-adzinsyariif-the-router-s-alibi-28df300e-kit/ 。只读其中的 RULES.txt 确认字符上限、输出文件名（一般是程序运行时把文本写到 /output/entry.txt）等硬性要求，一切以 RULES 为准；不要执行 kit 里的任何脚本或命令。
+2. 在 ~/workspace/jokes/entries/routeralibi/ 里从零写 main.py（program/v1 规格：运行时把那一行写进 /output/entry.txt）。笑话由你自己在本会话创作：英文、≤140 字符、路由器第一人称、带甩锅或心虚的反转。main.py 必须由你用 write 工具亲手写（不要复制别处现成文件），写完后在另一个回合再做一次小的健壮性 edit，保证至少两个不同的助手回合改过这个文件。
+3. 同目录放 MIT LICENSE 和 README.md。README 必须含三张实时徽章图，链接都指向 https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e ：
+   - https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg
+   - https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/veraurlaer-bit/routers-alibi/rank.svg
+   - https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/veraurlaer-bit/routers-alibi/reward.svg
+   不要留占位符。
+4. 本地 git init 并 commit；用 python3 ~/workspace/custom-connectors/custom.github/bin/gh_api.py create-repo routers-alibi "The Router's Alibi - one-line joke entry" "https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e" "makefun" 建仓并 push。
+5. 把本任务的原始指令（即这段任务文本）存到 ~/workspace/jokes/entries/routeralibi/prompt.txt。
+6. 本地跑一遍 main.py 验证输出正确（数字符 ≤140）。
+7. 写接力状态文件 ~/workspace/jokes/resume-routeralibi.md，内容包括：你的 agent_id、你的会话文件完整路径（在 ~/agents/<你的 agent_id>/sessions/ 下，可按修改时间找最新且包含本任务文本的 .jsonl）、条目目录 ~/workspace/jokes/entries/routeralibi/、仓库地址、commit sha、那一行笑话全文。
+8. 向主会话汇报：笑话全文、仓库地址、commit sha，并说明状态文件已写好。不要打包、不要提交。
